@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=42", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mycli"
+version = "0.1.0"
+description = "My CLI — local-first AI-powered command-line OS"
+requires-python = ">=3.10"
+dependencies = [
+    "click>=8.1",
+    "rich>=13.0",
+    "requests>=2.31",
+    "PyYAML>=6.0",
+]
+
+[project.scripts]
+mycli = "mycli.cli:cli"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["mycli*"]

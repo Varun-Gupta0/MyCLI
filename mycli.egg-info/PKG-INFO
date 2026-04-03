@@ -1,0 +1,9 @@
+Metadata-Version: 2.4
+Name: mycli
+Version: 0.1.0
+Summary: My CLI — local-first AI-powered command-line OS
+Requires-Python: >=3.10
+Requires-Dist: click>=8.1
+Requires-Dist: rich>=13.0
+Requires-Dist: requests>=2.31
+Requires-Dist: PyYAML>=6.0
